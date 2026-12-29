@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4d9">
+<title>Sara's World | A little life game</title>
+<meta name="description" content="Explore Sara Shareef's whimsical interactive portfolio, one little adventure at a time.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+<button class="wordmark" data-go="home" aria-label="Sara's World home"><span class="logo-spark">✳</span><span>Sara's <i>world</i>.</span></button>
+<nav aria-label="Main navigation"><button data-go="home">Town map</button><button data-go="passport">Passport <span id="count" class="count">0/5</span></button><button data-go="resume">Resume</button><button class="sound" id="sound" aria-pressed="false" aria-label="Turn effects on">♪ <span>Effects off</span></button></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer><span>Made with love & a little bit of code.</span><span>Sara Shareef <span class="heart">♥</span> 2026</span></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body></html>
